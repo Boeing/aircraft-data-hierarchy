@@ -1,0 +1,151 @@
+{
+  "file_header": {
+    "name": "Engine Deck"
+  },
+  "function": [
+    {
+      "dependent_var_ref": [
+        {
+          "var_id": "gross_thrust"
+        },
+        {
+          "var_id": "net_thrust"
+        },
+        {
+          "var_id": "ram_drag"
+        },
+        {
+          "var_id": "fuel_flow"
+        },
+        {
+          "var_id": "temp"
+        },
+        {
+          "var_id": "shaft_power"
+        }
+      ],
+      "independent_var_ref": [
+        {
+          "var_id": "mn"
+        },
+        {
+          "var_id": "alt"
+        },
+        {
+          "var_id": "throttle"
+        }
+      ],
+      "name": "Engine Deck Header"
+    }
+  ],
+  "ungridded_table_def": [
+    {
+      "data_point": [
+        {
+          "value": "0.8000 35000.0000 1.0000 14232.2245 5900.0000 8332.2245 1.0337 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.8000 35000.0000 0.8000 12576.2048 4720.0000 7856.2048 0.8114 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.7000 35000.0000 1.0000 12744.3787 5941.0722 6803.3065 0.9895 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.7000 35000.0000 0.8000 11173.8532 4752.8577 6420.9954 0.7647 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.4000 20000.0000 1.0000 15977.9206 9905.9853 6071.9354 1.3514 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.4000 20000.0000 0.8000 13581.2701 7924.7882 5656.4819 1.0604 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.6000 20000.0000 1.0000 18825.0466 8883.5419 9941.5047 1.4184 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.6000 20000.0000 0.8000 16481.1470 7106.8335 9374.3135 1.1347 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.8000 20000.0000 1.0000 23042.4136 8176.5756 14865.8381 1.5055 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.8000 20000.0000 0.8000 20653.0619 6541.2605 14111.8015 1.2222 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.6000 10000.0000 1.0000 24656.2091 10635.5899 14020.6191 1.7717 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.6000 10000.0000 0.8000 21755.0998 8508.4720 13246.6278 1.4405 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.4000 10000.0000 1.0000 20616.6479 12100.6379 8516.0100 1.6898 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.4000 10000.0000 0.8000 17600.6427 9680.5104 7920.1323 1.3552 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.2000 10000.0000 1.0000 18253.3623 14258.8107 3994.5516 1.6387 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.2000 10000.0000 0.8000 15061.5389 11407.0485 3654.4903 1.2910 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.0010 10000.0000 1.0000 17465.5897 17446.0755 19.5142 1.6201 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.0010 10000.0000 0.8000 13974.4525 13956.8604 17.5921 1.2431 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.0010 1000.0000 1.0000 20664.1986 20638.9163 25.2823 1.9233 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.0010 1000.0000 0.8000 16533.8752 16511.1331 22.7422 1.4979 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.2000 1000.0000 1.0000 21748.9636 16555.4639 5193.4997 1.9463 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.2000 1000.0000 0.8000 17994.1539 13244.3712 4749.7827 1.5509 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.4000 1000.0000 1.0000 25061.3429 13879.8608 11181.4821 2.0138 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.4000 1000.0000 0.8000 21514.9078 11103.8886 10411.0192 1.6335 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.6000 1000.0000 1.0000 30684.7869 12065.8055 18618.9814 2.1166 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.6000 1000.0000 0.8000 27281.9543 9652.6444 17629.3099 1.7410 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.6000 0.0000 1.0000 31415.2742 12222.1392 19193.1350 2.1575 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.6000 0.0000 0.8000 27955.0891 9777.7114 18177.3777 1.7774 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.4000 0.0000 1.0000 25573.8515 14065.8242 11508.0273 2.0507 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.4000 0.0000 0.8000 21969.7425 11252.6593 10717.0832 1.6654 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.2000 0.0000 1.0000 22142.8444 16803.6877 5339.1567 1.9815 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.2000 0.0000 0.8000 18326.0521 13442.9502 4883.1019 1.5807 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.0010 0.0000 1.0000 21019.1138 20993.1343 25.9796 1.9577 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        },
+        {
+          "value": "0.0010 0.0000 0.8000 16817.8721 16794.5074 23.3647 1.5272 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+        }
+      ],
+      "name": "Engine Deck Data",
+      "units": "unitless, unitless, unitless, lbf, lbf, lbf, lbm/s, unitless, hp"
+    }
+  ]
+}

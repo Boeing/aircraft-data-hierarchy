@@ -1,0 +1,329 @@
+{
+  "AirVehicle": {
+    "Airframe": {
+      "Empennage": {
+        "adh_data": {},
+        "adh_root": {},
+        "aliases": {},
+        "legacy_wbs_no": "1.2.2.4",
+        "node_kind": "control_account",
+        "sawe_group": "SAWE_G03_EMPENNAGE",
+        "wbs_level": 3,
+        "wbs_name": "Empennage",
+        "wbs_no": "1.1.3"
+      },
+      "Fuselage": {
+        "adh_data": {},
+        "adh_root": {},
+        "aliases": {},
+        "legacy_wbs_no": "1.2.2.2",
+        "node_kind": "control_account",
+        "sawe_group": "SAWE_G04_FUSELAGE",
+        "wbs_level": 3,
+        "wbs_name": "Fuselage",
+        "wbs_no": "1.1.1"
+      },
+      "LandingGear": {
+        "adh_data": {},
+        "adh_root": {},
+        "aliases": {},
+        "legacy_wbs_no": "1.2.4.9",
+        "node_kind": "control_account",
+        "sawe_group": "SAWE_G05_ALIGHTING_GEAR",
+        "wbs_level": 3,
+        "wbs_name": "Landing Gear",
+        "wbs_no": "1.1.5"
+      },
+      "Nacelle": {
+        "BasicStructure": {
+          "adh_data": {},
+          "adh_root": {},
+          "aliases": {},
+          "node_kind": "sawe_substructure",
+          "sawe_group": "SAWE_G06_ENGINE_SECTION_NACELLE",
+          "wbs_level": 4,
+          "wbs_name": "Basic Structure",
+          "wbs_no": "1.1.4.1"
+        },
+        "adh_data": {},
+        "adh_root": {},
+        "aliases": {},
+        "geometry": {
+          "cross_sections": [
+            {
+              "lower_curve": {
+                "degree": 3,
+                "points": [
+                  {
+                    "x": 0.0,
+                    "y": 0.5,
+                    "z": 0.0
+                  },
+                  {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": -0.4
+                  },
+                  {
+                    "x": 0.0,
+                    "y": -0.5,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "station": 0.0,
+              "upper_curve": {
+                "degree": 3,
+                "points": [
+                  {
+                    "x": 0.0,
+                    "y": 0.5,
+                    "z": 0.0
+                  },
+                  {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.4
+                  },
+                  {
+                    "x": 0.0,
+                    "y": -0.5,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "lower_curve": {
+                "degree": 3,
+                "points": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "z": 0.0
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.0,
+                    "z": -0.5
+                  },
+                  {
+                    "x": 0.5,
+                    "y": -0.5,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "station": 1.0,
+              "upper_curve": {
+                "degree": 3,
+                "points": [
+                  {
+                    "x": 0.5,
+                    "y": 0.5,
+                    "z": 0.0
+                  },
+                  {
+                    "x": 0.5,
+                    "y": 0.0,
+                    "z": 0.5
+                  },
+                  {
+                    "x": 0.5,
+                    "y": -0.5,
+                    "z": 0.0
+                  }
+                ]
+              }
+            },
+            {
+              "lower_curve": {
+                "degree": 3,
+                "points": [
+                  {
+                    "x": 1.0,
+                    "y": 0.5,
+                    "z": 0.0
+                  },
+                  {
+                    "x": 1.0,
+                    "y": 0.0,
+                    "z": -0.3
+                  },
+                  {
+                    "x": 1.0,
+                    "y": -0.5,
+                    "z": 0.0
+                  }
+                ]
+              },
+              "station": 2.0,
+              "upper_curve": {
+                "degree": 3,
+                "points": [
+                  {
+                    "x": 1.0,
+                    "y": 0.5,
+                    "z": 0.0
+                  },
+                  {
+                    "x": 1.0,
+                    "y": 0.0,
+                    "z": 0.3
+                  },
+                  {
+                    "x": 1.0,
+                    "y": -0.5,
+                    "z": 0.0
+                  }
+                ]
+              }
+            }
+          ],
+          "reference_axis": {
+            "degree": 3,
+            "points": [
+              {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              }
+            ]
+          }
+        },
+        "legacy_wbs_no": "1.2.2.5",
+        "mass_kg": 500.0,
+        "metadata": {
+          "adh_data": {},
+          "adh_root": {},
+          "aliases": {},
+          "key": "nacelle_metadata",
+          "value": "Example metadata for nacelle"
+        },
+        "node_kind": "control_account",
+        "parameters": {
+          "diameter": 1.0,
+          "length": 2.0,
+          "material": "Aluminum Alloy",
+          "weight": 500.0
+        },
+        "sawe_group": "SAWE_G06_ENGINE_SECTION_NACELLE",
+        "wbs_level": 3,
+        "wbs_name": "Nacelles/Pylons",
+        "wbs_no": "1.1.4"
+      },
+      "Wing": {
+        "adh_data": {},
+        "adh_root": {},
+        "aliases": {},
+        "legacy_wbs_no": "1.2.2.3",
+        "node_kind": "control_account",
+        "sawe_group": "SAWE_G01_WING",
+        "wbs_level": 3,
+        "wbs_name": "Wing",
+        "wbs_no": "1.1.2"
+      },
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "legacy_wbs_no": "1.2.2",
+      "node_kind": "summary_element",
+      "sawe_group": "SAWE_G04_FUSELAGE",
+      "wbs_level": 2,
+      "wbs_name": "Airframe",
+      "wbs_no": "1.1"
+    },
+    "VehicleSubsystems": {
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "legacy_wbs_no": "1.2.4",
+      "node_kind": "summary_element",
+      "wbs_level": 2,
+      "wbs_name": "Vehicle Subsystems",
+      "wbs_no": "1.3"
+    },
+    "adh_data": {},
+    "adh_root": {},
+    "aliases": {},
+    "legacy_wbs_no": "1.2",
+    "node_kind": "summary_element",
+    "wbs_level": 1,
+    "wbs_name": "AIR VEHICLE",
+    "wbs_no": "1.0"
+  },
+  "Avionics": {
+    "adh_data": {},
+    "adh_root": {},
+    "aliases": {},
+    "legacy_wbs_no": "1.2.5",
+    "node_kind": "summary_element",
+    "sawe_group": "SAWE_G14_AVIONICS",
+    "wbs_level": 1,
+    "wbs_name": "AVIONICS",
+    "wbs_no": "2.0"
+  },
+  "Propulsion": {
+    "Engine": {
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "node_kind": "summary_element",
+      "sawe_group": "SAWE_G08_PROPULSION",
+      "wbs_level": 2,
+      "wbs_name": "Engine",
+      "wbs_no": "3.1"
+    },
+    "FuelSystem": {
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "legacy_wbs_no": "1.2.4.8",
+      "node_kind": "summary_element",
+      "sawe_group": "SAWE_G08_PROPULSION",
+      "wbs_level": 2,
+      "wbs_name": "Fuel System",
+      "wbs_no": "3.3"
+    },
+    "adh_data": {},
+    "adh_root": {},
+    "aliases": {},
+    "legacy_wbs_no": "1.2.3",
+    "node_kind": "summary_element",
+    "sawe_group": "SAWE_G08_PROPULSION",
+    "wbs_level": 1,
+    "wbs_name": "PROPULSION",
+    "wbs_no": "3.0"
+  },
+  "adh_data": {},
+  "adh_root": {},
+  "aliases": {},
+  "legacy_wbs_no": "1.0",
+  "node_kind": "summary_element",
+  "transaction_log": [
+    {
+      "action": "update",
+      "actor_or_tool": "WBS_Migration",
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "source_standard": "MIL-STD-881F",
+      "summary": "Realigned legacy NacelleDemo aircraft_system.json to extended MIL-STD-881F L7 + SAWE RP A-8 WBS.",
+      "target_path": "AircraftSystem.AirVehicle.Airframe.NacellesPylons",
+      "timestamp": "2026-12-22T00:00:00Z"
+    }
+  ],
+  "wbs_level": 0,
+  "wbs_name": "Aircraft System",
+  "wbs_no": "0.0"
+}

@@ -1,0 +1,184 @@
+{
+  "AirVehicle": {
+    "VehicleSubsystems": {
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "architecture": {
+        "attributes": {
+          "cooling_requirements": {
+            "heat_dissipation": 4200.0,
+            "max_operating_temperature": 110.0,
+            "method": "Fuel-Oil Heat Exchanger"
+          },
+          "data_signals": [
+            {
+              "description": "Main manifold line pressure transducer (0-4000 psi).",
+              "destination": "CTRL",
+              "direction": "Input",
+              "name": "Pressure Sensor",
+              "source": "MANIFOLD",
+              "type": "Analog"
+            },
+            {
+              "description": "Engage backup electric pump on low pressure.",
+              "destination": "ACMP",
+              "direction": "Output",
+              "name": "ACMP Command",
+              "source": "CTRL",
+              "type": "Discrete"
+            },
+            {
+              "description": "Primary hydraulic pressure supply line.",
+              "destination": "MANIFOLD",
+              "direction": "Output",
+              "name": "Primary Supply",
+              "source": "EDP",
+              "type": "Analog"
+            },
+            {
+              "description": "Backup hydraulic pressure supply line.",
+              "destination": "MANIFOLD",
+              "direction": "Output",
+              "name": "Backup Supply",
+              "source": "ACMP",
+              "type": "Analog"
+            }
+          ],
+          "fluid_flow": {
+            "density": 995.0,
+            "flow_rate": 85.0,
+            "fluid_type": "Skydrol LD-4",
+            "max_pressure": 20680000.0,
+            "min_pressure": 1500000.0,
+            "temperature_range": [
+              -40.0,
+              110.0
+            ],
+            "viscosity": 0.011
+          },
+          "functional_blocks": [
+            {
+              "block_id": "EDP",
+              "description": "Primary variable-displacement axial piston hydraulic pump.",
+              "inputs": [
+                "Shaft Torque",
+                "Reservoir Suction"
+              ],
+              "name": "Engine-Driven Pump",
+              "outputs": [
+                "3000 psi Supply"
+              ]
+            },
+            {
+              "block_id": "ACMP",
+              "description": "Electric backup hydraulic pump for redundancy and ground ops.",
+              "inputs": [
+                "115V AC Power",
+                "Reservoir Suction"
+              ],
+              "name": "AC Motor Pump",
+              "outputs": [
+                "3000 psi Backup Supply"
+              ]
+            },
+            {
+              "block_id": "MANIFOLD",
+              "description": "Routes pressurized hydraulic fluid to primary flight controls and gear.",
+              "inputs": [
+                "3000 psi Supply",
+                "3000 psi Backup Supply"
+              ],
+              "name": "Distribution Manifold",
+              "outputs": [
+                "Flight Control Pressure",
+                "Landing Gear Pressure"
+              ]
+            },
+            {
+              "block_id": "CTRL",
+              "description": "Monitors pressure/temperature sensors and commands pump staging.",
+              "inputs": [
+                "Pressure Sensor",
+                "Temp Sensor"
+              ],
+              "name": "Hydraulic System Controller",
+              "outputs": [
+                "ACMP Command",
+                "Health Status"
+              ]
+            }
+          ],
+          "physical_characteristics": {
+            "center_of_gravity": {
+              "x": 12.4,
+              "y": 0.0,
+              "z": -0.3
+            },
+            "dimensions": {
+              "height": 0.45,
+              "length": 1.2,
+              "width": 0.65
+            },
+            "volume": 0.351,
+            "weight": 145.0
+          },
+          "power_requirements": {
+            "average_power": 1650.0,
+            "current": 42.0,
+            "frequency": 400.0,
+            "peak_power": 4830.0,
+            "power_type": "AC",
+            "voltage": 115.0
+          }
+        },
+        "components": [
+          "1.3.1.1",
+          "1.3.1.2",
+          "1.3.1.3",
+          "1.3.1.4"
+        ],
+        "mil_std_881f_reference": "1.3",
+        "name": "Primary Hydraulic Power System",
+        "type": "System",
+        "wbs_id": "1.3.1"
+      },
+      "legacy_wbs_no": "1.2.4",
+      "mass_kg": 145.0,
+      "node_kind": "summary_element",
+      "sawe_group": "SAWE_G12_HYDRAULIC_PNEUMATIC",
+      "wbs_level": 2,
+      "wbs_name": "Vehicle Subsystems",
+      "wbs_no": "1.3"
+    },
+    "adh_data": {},
+    "adh_root": {},
+    "aliases": {},
+    "legacy_wbs_no": "1.2",
+    "node_kind": "summary_element",
+    "wbs_level": 1,
+    "wbs_name": "AIR VEHICLE",
+    "wbs_no": "1.0"
+  },
+  "adh_data": {},
+  "adh_root": {},
+  "aliases": {},
+  "legacy_wbs_no": "1.0",
+  "node_kind": "summary_element",
+  "transaction_log": [
+    {
+      "action": "update",
+      "actor_or_tool": "SystemsDemo",
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "source_standard": "MIL-STD-881F",
+      "summary": "Attached Primary Hydraulic Power System (145.0 kg).",
+      "target_path": "AircraftSystem.AirVehicle.VehicleSubsystems",
+      "timestamp": "2026-12-22T23:00:49.846560Z"
+    }
+  ],
+  "wbs_level": 0,
+  "wbs_name": "Aircraft System",
+  "wbs_no": "0.0"
+}

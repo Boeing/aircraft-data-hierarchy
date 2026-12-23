@@ -1,0 +1,52 @@
+name: Test Package
+
+on:
+  push:
+    branches:
+      - '*'  # Trigger on push to any branch
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.10', '3.11', '3.12', '3.13']
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install build dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install build
+
+      - name: Build the package
+        run: |
+          python -m build
+
+      - name: Install the built wheel and test/viz dependencies
+        run: |
+          python -m pip install dist/*.whl
+          python -m pip install pytest pytest-cov coverage openpyxl ruff mypy graphviz tabulate ipython
+
+      - name: Lint with ruff
+        run: |
+          ruff check src tests scripts
+
+      - name: Type-check with mypy
+        run: |
+          mypy src
+
+      - name: Run tests
+        run: |
+          pytest -v

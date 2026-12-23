@@ -1,0 +1,733 @@
+{
+  "Propulsion": {
+    "Engine": {
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "architecture": {
+        "behavior": {
+          "design": true,
+          "engine_decks": [
+            {
+              "file_header": {
+                "name": "Engine Deck"
+              },
+              "function": [
+                {
+                  "dependent_var_ref": [
+                    {
+                      "var_id": "gross_thrust"
+                    },
+                    {
+                      "var_id": "net_thrust"
+                    },
+                    {
+                      "var_id": "ram_drag"
+                    },
+                    {
+                      "var_id": "fuel_flow"
+                    },
+                    {
+                      "var_id": "temp"
+                    },
+                    {
+                      "var_id": "shaft_power"
+                    }
+                  ],
+                  "independent_var_ref": [
+                    {
+                      "var_id": "mn"
+                    },
+                    {
+                      "var_id": "alt"
+                    },
+                    {
+                      "var_id": "throttle"
+                    }
+                  ],
+                  "name": "Engine Deck Header"
+                }
+              ],
+              "ungridded_table_def": [
+                {
+                  "data_point": [
+                    {
+                      "value": "0.8000 35000.0000 1.0000 14232.2245 5900.0000 8332.2245 1.0337 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.8000 35000.0000 0.8000 12576.2048 4720.0000 7856.2048 0.8114 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.7000 35000.0000 1.0000 12744.3787 5941.0722 6803.3065 0.9895 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.7000 35000.0000 0.8000 11173.8532 4752.8577 6420.9954 0.7647 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 20000.0000 1.0000 15977.9206 9905.9853 6071.9354 1.3514 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 20000.0000 0.8000 13581.2701 7924.7882 5656.4819 1.0604 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 20000.0000 1.0000 18825.0466 8883.5419 9941.5047 1.4184 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 20000.0000 0.8000 16481.1470 7106.8335 9374.3135 1.1347 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.8000 20000.0000 1.0000 23042.4136 8176.5756 14865.8381 1.5055 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.8000 20000.0000 0.8000 20653.0619 6541.2605 14111.8015 1.2222 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 10000.0000 1.0000 24656.2091 10635.5899 14020.6191 1.7717 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 10000.0000 0.8000 21755.0998 8508.4720 13246.6278 1.4405 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 10000.0000 1.0000 20616.6479 12100.6379 8516.0100 1.6898 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 10000.0000 0.8000 17600.6427 9680.5104 7920.1323 1.3552 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 10000.0000 1.0000 18253.3623 14258.8107 3994.5516 1.6387 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 10000.0000 0.8000 15061.5389 11407.0485 3654.4903 1.2910 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 10000.0000 1.0000 17465.5897 17446.0755 19.5142 1.6201 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 10000.0000 0.8000 13974.4525 13956.8604 17.5921 1.2431 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 1000.0000 1.0000 20664.1986 20638.9163 25.2823 1.9233 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 1000.0000 0.8000 16533.8752 16511.1331 22.7422 1.4979 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 1000.0000 1.0000 21748.9636 16555.4639 5193.4997 1.9463 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 1000.0000 0.8000 17994.1539 13244.3712 4749.7827 1.5509 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 1000.0000 1.0000 25061.3429 13879.8608 11181.4821 2.0138 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 1000.0000 0.8000 21514.9078 11103.8886 10411.0192 1.6335 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 1000.0000 1.0000 30684.7869 12065.8055 18618.9814 2.1166 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 1000.0000 0.8000 27281.9543 9652.6444 17629.3099 1.7410 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 0.0000 1.0000 31415.2742 12222.1392 19193.1350 2.1575 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 0.0000 0.8000 27955.0891 9777.7114 18177.3777 1.7774 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 0.0000 1.0000 25573.8515 14065.8242 11508.0273 2.0507 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 0.0000 0.8000 21969.7425 11252.6593 10717.0832 1.6654 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 0.0000 1.0000 22142.8444 16803.6877 5339.1567 1.9815 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 0.0000 0.8000 18326.0521 13442.9502 4883.1019 1.5807 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 0.0000 1.0000 21019.1138 20993.1343 25.9796 1.9577 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 0.0000 0.8000 16817.8721 16794.5074 23.3647 1.5272 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    }
+                  ],
+                  "name": "Engine Deck Data",
+                  "units": "unitless, unitless, unitless, lbf, lbf, lbf, lbm/s, unitless, hp"
+                }
+              ]
+            },
+            {
+              "file_header": {
+                "name": "Engine Deck"
+              },
+              "function": [
+                {
+                  "dependent_var_ref": [
+                    {
+                      "var_id": "gross_thrust"
+                    },
+                    {
+                      "var_id": "net_thrust"
+                    },
+                    {
+                      "var_id": "ram_drag"
+                    },
+                    {
+                      "var_id": "fuel_flow"
+                    },
+                    {
+                      "var_id": "temp"
+                    },
+                    {
+                      "var_id": "shaft_power"
+                    }
+                  ],
+                  "independent_var_ref": [
+                    {
+                      "var_id": "mn"
+                    },
+                    {
+                      "var_id": "alt"
+                    },
+                    {
+                      "var_id": "throttle"
+                    }
+                  ],
+                  "name": "Engine Deck Header"
+                }
+              ],
+              "ungridded_table_def": [
+                {
+                  "data_point": [
+                    {
+                      "value": "0.8000 35000.0000 1.0000 14910.1038 5900.0000 9010.1038 1.0028 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.8000 35000.0000 0.8000 13234.4933 4720.0000 8514.4933 0.7931 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.7000 35000.0000 1.0000 13318.0476 5960.1354 7357.9122 0.9606 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.7000 35000.0000 0.8000 11725.7369 4768.1083 6957.6286 0.7478 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 20000.0000 1.0000 16393.4789 9872.1587 6521.3202 1.2985 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 20000.0000 0.8000 13957.5132 7897.7270 6059.7862 1.0284 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 20000.0000 1.0000 19539.0336 8816.9773 10722.0563 1.3699 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 20000.0000 0.8000 17149.6264 7053.5818 10096.0446 1.1049 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.8000 20000.0000 1.0000 24167.2786 8080.4139 16086.8647 1.4592 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.8000 20000.0000 0.8000 21725.8917 6464.3311 15261.5606 1.1943 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 10000.0000 1.0000 25429.8979 10390.1650 15039.7329 1.6997 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 10000.0000 0.8000 22514.3009 8312.1320 14202.1689 1.3914 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 10000.0000 1.0000 20937.9260 11862.0266 9075.8994 1.6107 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 10000.0000 0.8000 17921.5611 9489.6213 8431.9398 1.3010 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 10000.0000 1.0000 18289.8472 14057.2775 4232.5697 1.5536 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 10000.0000 0.8000 15110.8653 11245.8220 3865.0432 1.2333 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 10000.0000 1.0000 17414.9258 17394.2924 20.6334 1.5336 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 10000.0000 0.8000 13933.9843 13915.4339 18.5504 1.1863 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 1000.0000 1.0000 20463.0193 20436.4289 26.5904 1.8161 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 1000.0000 0.8000 16373.0122 16349.1431 23.8691 1.4260 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 1000.0000 1.0000 21675.8836 16198.0501 5477.8335 1.8417 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 1000.0000 0.8000 17962.3222 12958.4401 5003.8821 1.4789 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 1000.0000 1.0000 25319.5094 13456.4857 11863.0237 1.9117 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 1000.0000 0.8000 21807.7942 10765.1887 11042.6056 1.5619 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 1000.0000 1.0000 31562.4796 11654.6546 19907.8250 2.0233 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 1000.0000 0.8000 28179.4411 9323.7237 18855.7174 1.6748 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 0.0000 1.0000 32311.4909 11794.3004 20517.1905 2.0621 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.6000 0.0000 0.8000 28875.0051 9435.4404 19439.5647 1.7092 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 0.0000 1.0000 25842.4046 13634.0881 12208.3165 1.9476 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.4000 0.0000 0.8000 22274.2356 10907.2705 11366.9651 1.5932 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 0.0000 1.0000 22054.5159 16425.9766 5628.5393 1.8749 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.2000 0.0000 0.8000 18282.9510 13140.7813 5142.1697 1.5068 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 0.0000 1.0000 20801.3627 20774.0531 27.3096 1.8488 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    },
+                    {
+                      "value": "0.0010 0.0000 0.8000 16643.7547 16619.2425 24.5122 1.4534 2857.0000 0.0000 <!-- mn, alt, throttle, gross_thrust, net_thrust, ram_drag, fuel_flow, temp, shaft_power -->"
+                    }
+                  ],
+                  "name": "Engine Deck Data",
+                  "units": "unitless, unitless, unitless, lbf, lbf, lbf, lbm/s, unitless, hp"
+                }
+              ]
+            }
+          ],
+          "flight_conditions_design": {
+            "alt": [
+              35000.0
+            ],
+            "mn": [
+              0.8
+            ],
+            "name": "fc"
+          },
+          "name": "CycleBehavior",
+          "performance_components": [
+            {
+              "fg_0_source": "core_nozz",
+              "fg_1_source": "byp_nozz",
+              "name": "perf",
+              "pt2_source": "inlet",
+              "pt3_source": "hpc",
+              "ram_drag_source": "inlet",
+              "wfuel_0_source": "burner"
+            }
+          ]
+        },
+        "cycle": {
+          "design_point": {
+            "elements": [
+              {
+                "mn": 0.751,
+                "name": "inlet",
+                "ram_recovery": 0.999,
+                "type": "inlet"
+              },
+              {
+                "bleed_names": [],
+                "eff_des": 0.8948,
+                "map_data": "FanMap",
+                "map_extrap": true,
+                "mn": 0.4578,
+                "name": "fan",
+                "pr_des": 1.685,
+                "type": "comp"
+              },
+              {
+                "bpr": 5.805,
+                "mn1": 0.3104,
+                "mn2": 0.4518,
+                "name": "splitter",
+                "type": "splitter"
+              },
+              {
+                "dPqP": 0.0048,
+                "mn": 0.3121,
+                "name": "duct4",
+                "type": "duct"
+              },
+              {
+                "bleed_names": [],
+                "eff_des": 0.9243,
+                "map_data": "LPCMap",
+                "map_extrap": true,
+                "mn": 0.3059,
+                "name": "lpc",
+                "pr_des": 1.935,
+                "type": "comp"
+              },
+              {
+                "dPqP": 0.0101,
+                "mn": 0.3563,
+                "name": "duct6",
+                "type": "duct"
+              },
+              {
+                "bleed_names": [
+                  "cool1",
+                  "cool2",
+                  "cust"
+                ],
+                "eff_des": 0.8707,
+                "frac_P": [
+                  0.5,
+                  0.55,
+                  0.5
+                ],
+                "frac_W": [
+                  0.050708,
+                  0.020274,
+                  0.0445
+                ],
+                "frac_work": [
+                  0.5,
+                  0.5,
+                  0.5
+                ],
+                "map_data": "HPCMap",
+                "map_extrap": true,
+                "mn": 0.2442,
+                "name": "hpc",
+                "pr_des": 9.369,
+                "type": "comp"
+              },
+              {
+                "bleed_names": [
+                  "cool3",
+                  "cool4"
+                ],
+                "frac_W": [
+                  0.067214,
+                  0.101256
+                ],
+                "mn": 0.3,
+                "name": "bld3",
+                "type": "bleed"
+              },
+              {
+                "dp_qp": 0.054,
+                "fuel_type": "Jet-A(g)",
+                "mn": 0.1025,
+                "name": "burner",
+                "type": "comb"
+              },
+              {
+                "bleed_names": [
+                  "cool3",
+                  "cool4"
+                ],
+                "eff_des": 0.8888,
+                "frac_P": [
+                  1.0,
+                  0.0
+                ],
+                "map_data": "HPTMap",
+                "map_extrap": true,
+                "mn": 0.365,
+                "name": "hpt",
+                "type": "turb"
+              },
+              {
+                "dPqP": 0.0051,
+                "mn": 0.3063,
+                "name": "duct11",
+                "type": "duct"
+              },
+              {
+                "bleed_names": [
+                  "cool1",
+                  "cool2"
+                ],
+                "eff_des": 0.8996,
+                "frac_P": [
+                  1.0,
+                  0.0
+                ],
+                "map_data": "LPTMap",
+                "map_extrap": true,
+                "mn": 0.4127,
+                "name": "lpt",
+                "type": "turb"
+              },
+              {
+                "dPqP": 0.0107,
+                "mn": 0.4463,
+                "name": "duct13",
+                "type": "duct"
+              },
+              {
+                "cv": 0.9933,
+                "loss_coef": "Cv",
+                "name": "core_nozz",
+                "nozz_type": "CV",
+                "type": "nozz"
+              },
+              {
+                "bleed_names": [
+                  "bypBld"
+                ],
+                "frac_W": [
+                  0.005
+                ],
+                "mn": 0.4489,
+                "name": "byp_bld",
+                "type": "bleed"
+              },
+              {
+                "dPqP": 0.0149,
+                "mn": 0.4589,
+                "name": "duct15",
+                "type": "duct"
+              },
+              {
+                "cv": 0.9939,
+                "loss_coef": "Cv",
+                "name": "byp_nozz",
+                "nozz_type": "CV",
+                "type": "nozz"
+              },
+              {
+                "name": "lp_shaft",
+                "nmech_type": "LP",
+                "num_ports": 3,
+                "type": "shaft"
+              },
+              {
+                "name": "hp_shaft",
+                "nmech_type": "HP",
+                "num_ports": 2,
+                "type": "shaft"
+              }
+            ],
+            "flow_connections": [
+              [
+                "fc",
+                "inlet"
+              ],
+              [
+                "inlet",
+                "fan"
+              ],
+              [
+                "fan",
+                "splitter"
+              ],
+              [
+                "splitter",
+                "duct4__1"
+              ],
+              [
+                "duct4",
+                "lpc"
+              ],
+              [
+                "lpc",
+                "duct6"
+              ],
+              [
+                "duct6",
+                "hpc"
+              ],
+              [
+                "hpc",
+                "bld3"
+              ],
+              [
+                "bld3",
+                "burner"
+              ],
+              [
+                "burner",
+                "hpt"
+              ],
+              [
+                "hpt",
+                "duct11"
+              ],
+              [
+                "duct11",
+                "lpt"
+              ],
+              [
+                "lpt",
+                "duct13"
+              ],
+              [
+                "duct13",
+                "core_nozz"
+              ],
+              [
+                "splitter",
+                "byp_bld__2"
+              ],
+              [
+                "byp_bld",
+                "duct15"
+              ],
+              [
+                "duct15",
+                "byp_nozz"
+              ]
+            ],
+            "global_connections": [
+              "fan,lp_shaft",
+              "lpc,lp_shaft",
+              "lpt,lp_shaft",
+              "hpc,hp_shaft",
+              "hpt,hp_shaft"
+            ],
+            "name": "Cycle"
+          },
+          "od_points": [
+            {
+              "flight_conditions_od": {
+                "alt": [
+                  35000.0,
+                  35000.0,
+                  20000.0,
+                  20000.0,
+                  20000.0,
+                  10000.0,
+                  10000.0,
+                  10000.0,
+                  10000.0,
+                  1000.0,
+                  1000.0,
+                  1000.0,
+                  1000.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "d_ts": 0.0,
+                "mn": [
+                  0.8,
+                  0.7,
+                  0.4,
+                  0.6,
+                  0.8,
+                  0.6,
+                  0.4,
+                  0.2,
+                  0.001,
+                  0.001,
+                  0.2,
+                  0.4,
+                  0.6,
+                  0.6,
+                  0.4,
+                  0.2,
+                  0.001
+                ],
+                "name": "od_full_pwr_fc"
+              },
+              "name": "OD_full_pwr",
+              "throttle_mode": "T4"
+            },
+            {
+              "PC": [
+                1.0,
+                0.8
+              ],
+              "flight_conditions_od": {
+                "alt": [
+                  35000.0,
+                  35000.0,
+                  35000.0,
+                  10000.0,
+                  10000.0,
+                  10000.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "d_ts": 0.0,
+                "mn": [
+                  0.8,
+                  0.7,
+                  0.4,
+                  0.8,
+                  0.6,
+                  0.4,
+                  0.6,
+                  0.4,
+                  0.2
+                ],
+                "name": "od_part_pwr_fc"
+              },
+              "name": "OD_part_pwr",
+              "throttle_mode": "percent_thrust"
+            }
+          ]
+        },
+        "description": "Main engine component",
+        "metadata": {
+          "key": "example_key",
+          "value": "example_value"
+        },
+        "name": "Engine",
+        "performance": {
+          "name": "CyclePerformance",
+          "thermo_method": "CEA",
+          "throttle_mode": "T4"
+        },
+        "subcomponents": []
+      },
+      "node_kind": "summary_element",
+      "sawe_group": "SAWE_G08_PROPULSION",
+      "wbs_level": 2,
+      "wbs_name": "Engine",
+      "wbs_no": "3.1"
+    },
+    "adh_data": {},
+    "adh_root": {},
+    "aliases": {},
+    "legacy_wbs_no": "1.2.3",
+    "node_kind": "summary_element",
+    "sawe_group": "SAWE_G08_PROPULSION",
+    "wbs_level": 1,
+    "wbs_name": "PROPULSION",
+    "wbs_no": "3.0"
+  },
+  "adh_data": {},
+  "adh_root": {},
+  "aliases": {},
+  "legacy_wbs_no": "1.0",
+  "node_kind": "summary_element",
+  "transaction_log": [
+    {
+      "action": "update",
+      "actor_or_tool": "WBS_Migration",
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "source_standard": "MIL-STD-881F",
+      "summary": "Realigned legacy step12_adh.json from OuterNest to canonical MIL-STD-881F WBS 3.1 (AircraftSystem.Propulsion.Engine).",
+      "target_path": "AircraftSystem.Propulsion.Engine",
+      "timestamp": "2026-12-22T00:00:00Z"
+    }
+  ],
+  "wbs_level": 0,
+  "wbs_name": "Aircraft System",
+  "wbs_no": "0.0"
+}

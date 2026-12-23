@@ -1,0 +1,86 @@
+[build-system]
+requires = ["setuptools>=61", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools_scm]
+fallback_version = "0.1.0.dev0"
+
+[project]
+name = "aircraft_data_hierarchy"
+description = "The Aircraft Data Hierarchy (ADH) is a modern data definition standard for the aerospace vehicle design studies. The ADH enables engineers to exchange information (i.e. geometry, disciplinary tool inputs/outputs, requirements, etc.) between tools using a common data structure and a schema that can be validated."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Ranald M Engelbeck" },
+    { email = "ranald.m.engelbeck@boeing.com" },
+    { name = "Eduardo Ocampo" },
+]
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Copyright :: The Boeing Company",
+    "License :: Apache License Version 2.0",
+]
+
+dependencies = [
+    "pydantic>=2.0",
+    "numpy",
+    "lxml>=5.0",
+    "pyyaml>=6.0",
+]
+
+dynamic = ["version", "scripts"]
+
+[project.optional-dependencies]
+viz = [
+    "graphviz",
+    "tabulate",
+    "IPython",
+]
+test = [
+    "pytest",
+    "pytest-cov",
+    "coverage",
+    "openpyxl",
+    "ruff",
+    "mypy",
+]
+docs = [
+    "sphinx",
+    "jupyter",
+    "autodocsumm",
+    "sphinx-rtd-theme",
+    "sphinx-automodapi",
+    "myst-nb",
+]
+
+[project.urls]
+"Source" = "https://github.com/Boeing/aircraft-data-hierarchy"
+
+[tool.setuptools.packages.find]
+where = ["./src"]
+include = ["aircraft_data_hierarchy*"]
+
+[tool.setuptools.package-data]
+aircraft_data_hierarchy = ["work_breakdown_structure/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = "tests"
+markers = [
+    "slow: multi-megabyte CPACS aircraft round-trip benchmarks",
+]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501", "W291", "W293"]
+
+[tool.mypy]
+python_version = "3.10"
+plugins = ["pydantic.mypy"]
+ignore_missing_imports = true
+warn_unused_ignores = true

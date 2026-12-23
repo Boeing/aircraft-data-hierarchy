@@ -1,0 +1,519 @@
+{
+  "Propulsion": {
+    "Engine": {
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "architecture": {
+        "adh_data": {},
+        "adh_root": {},
+        "aliases": {},
+        "behavior": {
+          "adh_data": {},
+          "adh_root": {},
+          "aliases": {},
+          "design": true,
+          "flight_conditions_design": {
+            "adh_data": {},
+            "adh_root": {},
+            "aliases": {},
+            "alt": [
+              35000.0
+            ],
+            "mn": [
+              0.8
+            ],
+            "name": "fc"
+          },
+          "name": "CycleBehavior",
+          "performance_components": [
+            {
+              "adh_data": {},
+              "adh_root": {},
+              "aliases": {},
+              "fg_0_source": "core_nozz",
+              "fg_1_source": "byp_nozz",
+              "name": "perf",
+              "pt2_source": "inlet",
+              "pt3_source": "hpc",
+              "ram_drag_source": "inlet",
+              "wfuel_0_source": "burner"
+            }
+          ]
+        },
+        "cycle": {
+          "adh_data": {},
+          "adh_root": {},
+          "aliases": {},
+          "design_point": {
+            "adh_data": {},
+            "adh_root": {},
+            "aliases": {},
+            "elements": [
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "mn": 0.751,
+                "name": "inlet",
+                "ram_recovery": 0.999,
+                "type": "inlet"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "bleed_names": [],
+                "eff_des": 0.8948,
+                "map_data": "FanMap",
+                "map_extrap": true,
+                "mn": 0.4578,
+                "name": "fan",
+                "pr_des": 1.685,
+                "type": "comp"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "bpr": 5.105,
+                "mn1": 0.3104,
+                "mn2": 0.4518,
+                "name": "splitter",
+                "type": "splitter"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "dPqP": 0.0048,
+                "mn": 0.3121,
+                "name": "duct4",
+                "type": "duct"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "bleed_names": [],
+                "eff_des": 0.9243,
+                "map_data": "LPCMap",
+                "map_extrap": true,
+                "mn": 0.3059,
+                "name": "lpc",
+                "pr_des": 1.935,
+                "type": "comp"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "dPqP": 0.0101,
+                "mn": 0.3563,
+                "name": "duct6",
+                "type": "duct"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "bleed_names": [
+                  "cool1",
+                  "cool2",
+                  "cust"
+                ],
+                "eff_des": 0.8707,
+                "frac_P": [
+                  0.5,
+                  0.55,
+                  0.5
+                ],
+                "frac_W": [
+                  0.050708,
+                  0.020274,
+                  0.0445
+                ],
+                "frac_work": [
+                  0.5,
+                  0.5,
+                  0.5
+                ],
+                "map_data": "HPCMap",
+                "map_extrap": true,
+                "mn": 0.2442,
+                "name": "hpc",
+                "pr_des": 9.369,
+                "type": "comp"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "bleed_names": [
+                  "cool3",
+                  "cool4"
+                ],
+                "frac_W": [
+                  0.067214,
+                  0.101256
+                ],
+                "mn": 0.3,
+                "name": "bld3",
+                "type": "bleed"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "dp_qp": 0.054,
+                "fuel_type": "Jet-A(g)",
+                "mn": 0.1025,
+                "name": "burner",
+                "type": "comb"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "bleed_names": [
+                  "cool3",
+                  "cool4"
+                ],
+                "eff_des": 0.8888,
+                "frac_P": [
+                  1.0,
+                  0.0
+                ],
+                "map_data": "HPTMap",
+                "map_extrap": true,
+                "mn": 0.365,
+                "name": "hpt",
+                "type": "turb"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "dPqP": 0.0051,
+                "mn": 0.3063,
+                "name": "duct11",
+                "type": "duct"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "bleed_names": [
+                  "cool1",
+                  "cool2"
+                ],
+                "eff_des": 0.8996,
+                "frac_P": [
+                  1.0,
+                  0.0
+                ],
+                "map_data": "LPTMap",
+                "map_extrap": true,
+                "mn": 0.4127,
+                "name": "lpt",
+                "type": "turb"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "dPqP": 0.0107,
+                "mn": 0.4463,
+                "name": "duct13",
+                "type": "duct"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "cv": 0.9933,
+                "loss_coef": "Cv",
+                "name": "core_nozz",
+                "nozz_type": "CV",
+                "type": "nozz"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "bleed_names": [
+                  "bypBld"
+                ],
+                "frac_W": [
+                  0.005
+                ],
+                "mn": 0.4489,
+                "name": "byp_bld",
+                "type": "bleed"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "dPqP": 0.0149,
+                "mn": 0.4589,
+                "name": "duct15",
+                "type": "duct"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "cv": 0.9939,
+                "loss_coef": "Cv",
+                "name": "byp_nozz",
+                "nozz_type": "CV",
+                "type": "nozz"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "name": "lp_shaft",
+                "nmech_type": "LP",
+                "num_ports": 3,
+                "type": "shaft"
+              },
+              {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "name": "hp_shaft",
+                "nmech_type": "HP",
+                "num_ports": 2,
+                "type": "shaft"
+              }
+            ],
+            "flow_connections": [
+              [
+                "fc",
+                "inlet"
+              ],
+              [
+                "inlet",
+                "fan"
+              ],
+              [
+                "fan",
+                "splitter"
+              ],
+              [
+                "splitter",
+                "duct4__1"
+              ],
+              [
+                "duct4",
+                "lpc"
+              ],
+              [
+                "lpc",
+                "duct6"
+              ],
+              [
+                "duct6",
+                "hpc"
+              ],
+              [
+                "hpc",
+                "bld3"
+              ],
+              [
+                "bld3",
+                "burner"
+              ],
+              [
+                "burner",
+                "hpt"
+              ],
+              [
+                "hpt",
+                "duct11"
+              ],
+              [
+                "duct11",
+                "lpt"
+              ],
+              [
+                "lpt",
+                "duct13"
+              ],
+              [
+                "duct13",
+                "core_nozz"
+              ],
+              [
+                "splitter",
+                "byp_bld__2"
+              ],
+              [
+                "byp_bld",
+                "duct15"
+              ],
+              [
+                "duct15",
+                "byp_nozz"
+              ]
+            ],
+            "global_connections": [
+              "fan,lp_shaft",
+              "lpc,lp_shaft",
+              "lpt,lp_shaft",
+              "hpc,hp_shaft",
+              "hpt,hp_shaft"
+            ],
+            "name": "Cycle"
+          },
+          "od_points": [
+            {
+              "adh_data": {},
+              "adh_root": {},
+              "aliases": {},
+              "flight_conditions_od": {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "alt": [
+                  35000.0,
+                  20000.0,
+                  20000.0,
+                  20000.0,
+                  10000.0,
+                  10000.0,
+                  10000.0,
+                  10000.0,
+                  1000.0,
+                  1000.0,
+                  1000.0,
+                  1000.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "d_ts": 0.0,
+                "mn": [
+                  0.8,
+                  0.4,
+                  0.6,
+                  0.8,
+                  0.6,
+                  0.4,
+                  0.2,
+                  0.001,
+                  0.001,
+                  0.2,
+                  0.4,
+                  0.6,
+                  0.6,
+                  0.4,
+                  0.2,
+                  0.001
+                ],
+                "name": "od_full_pwr_fc"
+              },
+              "name": "OD_full_pwr",
+              "throttle_mode": "T4"
+            },
+            {
+              "PC": [
+                1.0,
+                0.8
+              ],
+              "adh_data": {},
+              "adh_root": {},
+              "aliases": {},
+              "flight_conditions_od": {
+                "adh_data": {},
+                "adh_root": {},
+                "aliases": {},
+                "alt": [
+                  35000.0,
+                  35000.0,
+                  10000.0,
+                  10000.0,
+                  10000.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "d_ts": 0.0,
+                "mn": [
+                  0.8,
+                  0.4,
+                  0.8,
+                  0.6,
+                  0.4,
+                  0.6,
+                  0.4,
+                  0.2
+                ],
+                "name": "od_part_pwr_fc"
+              },
+              "name": "OD_part_pwr",
+              "throttle_mode": "percent_thrust"
+            }
+          ]
+        },
+        "description": "Main high-bypass turbofan engine component",
+        "metadata": {
+          "adh_data": {},
+          "adh_root": {},
+          "aliases": {},
+          "key": "engine_family",
+          "value": "HBTF_2040"
+        },
+        "name": "Engine",
+        "performance": {
+          "adh_data": {},
+          "adh_root": {},
+          "aliases": {},
+          "name": "CyclePerformance",
+          "thermo_method": "CEA",
+          "throttle_mode": "T4"
+        },
+        "subcomponents": []
+      },
+      "mass_kg": 2850.0,
+      "node_kind": "summary_element",
+      "sawe_group": "SAWE_G08_PROPULSION",
+      "wbs_level": 2,
+      "wbs_name": "Engine",
+      "wbs_no": "3.1"
+    },
+    "adh_data": {},
+    "adh_root": {},
+    "aliases": {},
+    "legacy_wbs_no": "1.2.3",
+    "node_kind": "summary_element",
+    "sawe_group": "SAWE_G08_PROPULSION",
+    "wbs_level": 1,
+    "wbs_name": "PROPULSION",
+    "wbs_no": "3.0"
+  },
+  "adh_data": {},
+  "adh_root": {},
+  "aliases": {},
+  "legacy_wbs_no": "1.0",
+  "node_kind": "summary_element",
+  "transaction_log": [
+    {
+      "action": "update",
+      "actor_or_tool": "PropulsionDemo",
+      "adh_data": {},
+      "adh_root": {},
+      "aliases": {},
+      "source_standard": "MIL-STD-881F",
+      "summary": "Populated HBTF MultiPointCycle (19 elements, 2 OD points).",
+      "target_path": "AircraftSystem.Propulsion.Engine",
+      "timestamp": "2026-12-22T23:03:57.208629Z"
+    }
+  ],
+  "wbs_level": 0,
+  "wbs_name": "Aircraft System",
+  "wbs_no": "0.0"
+}
