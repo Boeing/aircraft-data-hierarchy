@@ -118,7 +118,7 @@ if __name__ == "__main__":
     ADHInstance= generate_test_ADH_propulsion()
     ADHInstance = JSON_to_ADH(output + "step1_adh.json", ADHInstance)
 
-    # Intantiate the pyCycle builder class
+    # Instantiate the pyCycle builder class
     pycTest = pyCycleBuilder(ADHInstance)
 
     # Load inputs to builder from ADH
@@ -132,7 +132,7 @@ if __name__ == "__main__":
 
     # USER SCRIPT FOR RUNNING ANALYSIS BELOW THIS LINE
     # -----------------------------------------------
-    prob, flight_env = HBTFprep(prob, ADHInstance) # Sets initial guess and mach #, altitute pairs
+    prob, flight_env = HBTFprep(prob, ADHInstance) # Sets initial guess and mach #, altitude pairs
     om.n2(prob, show_browser=False)
     prob.set_solver_print(level=-1)
     prob.set_solver_print(level=2, depth=1)

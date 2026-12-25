@@ -133,7 +133,7 @@ if __name__ == "__main__":
     ADHInstance= generate_test_ADH_propulsion()
     ADHInstance = JSON_to_ADH(output + "step8_adh.json", ADHInstance)
 
-    # Intantiate the pyCycle builder class
+    # Instantiate the pyCycle builder class
     pycTest = pyCycleBuilder(ADHInstance)
 
     # Load inputs to builder from ADH
@@ -147,7 +147,7 @@ if __name__ == "__main__":
 
     # USER SCRIPT FOR RUNNING ANALYSIS BELOW THIS LINE
     # -----------------------------------------------
-    prob, flight_env = HBTFprep(prob, ADHInstance) #Sets initial guess and mach #, altitute pairs
+    prob, flight_env = HBTFprep(prob, ADHInstance) #Sets initial guess and mach #, altitude pairs
     om.n2(prob, show_browser=False)
     prob.set_solver_print(level=-1)
     prob.set_solver_print(level=2, depth=1)
@@ -206,7 +206,7 @@ if __name__ == "__main__":
             #Write the data point to the ADHInstance
             append_data_point_ADH(prob, ADHInstance.behavior.engine_decks[deck_index].ungridded_table_def[0], promoted_names=promoted_names, ordered_keys=ordered_keys)
 
-            #Write the data poin to JSON(for later use in Aviary)
+            #Write the data point to JSON (for later use in Aviary)
             append_data_point_json(prob, json_file_path, promoted_names=promoted_names, ordered_keys=ordered_keys)
 
 
