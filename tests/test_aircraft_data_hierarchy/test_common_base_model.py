@@ -7,6 +7,11 @@ class TestCommonBaseModel(unittest.TestCase):
     def setUp(self):
         self.model = CommonBaseModel()
 
+    def test_removed_fields_are_absent(self):
+        for name in ("adh_data", "adh_root"):
+            self.assertNotIn(name, CommonBaseModel.model_fields)
+            self.assertFalse(hasattr(self.model, name))
+
     def test_create_node(self):
         self.model.create_node('root.node1', {'key': 'value'})
         self.assertEqual(self.model.get_node('root.node1'), {'key': 'value'})

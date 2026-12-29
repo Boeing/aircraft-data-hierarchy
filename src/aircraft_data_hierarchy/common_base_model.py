@@ -1,6 +1,6 @@
 import copy
 from typing import Any, Dict, List, Optional, Union
-from pydantic import BaseModel, Field, field_validator, ConfigDict, ValidationInfo
+from pydantic import BaseModel, Field, PrivateAttr, field_validator, ConfigDict, ValidationInfo
 from .errors import ADHError
 
 class NodeNotFoundError(ADHError):
@@ -16,14 +16,11 @@ class CommonBaseModel(BaseModel):
     A base model providing common validation logic for all derived models.
 
     Attributes:
-        adh_data (Optional[Dict[str, Any]]): Dictionary for storing additional data.
-        adh_root (Optional[Dict[str, Any]]): Dictionary representing the root of the ADH (Application Data Hierarchy).
         aliases (Optional[Dict[str, str]]): Dictionary for storing alias to path mappings.
     """
 
-    adh_data: Optional[Dict[str, Any]] = Field(default_factory=dict)
-    adh_root: Optional[Dict[str, Any]] = Field(default_factory=dict)
     aliases: Optional[Dict[str, str]] = Field(default_factory=dict)
+    _nodes: Optional[Dict[str, Any]] = PrivateAttr(default=None)
 
     model_config = ConfigDict(
         validate_assignment=True,
@@ -74,9 +71,9 @@ class CommonBaseModel(BaseModel):
             raise PathAlreadyExistsError(f"A node already exists at the specified path: {path}")
 
         path_components = path.split(".")
-        if self.adh_root is None:
-            self.adh_root = {}
-        current_node: Any = self.adh_root
+        if self._nodes is None:
+            self._nodes = {}
+        current_node: Any = self._nodes
 
         for component in path_components[:-1]:
             if not isinstance(current_node, dict):
@@ -101,10 +98,10 @@ class CommonBaseModel(BaseModel):
         """
         if self.aliases and path in self.aliases:
             path = self.aliases[path]
-        if self.adh_root is None:
+        if self._nodes is None:
             return None
         path_components = path.split(".")
-        current_node: Any = self.adh_root
+        current_node: Any = self._nodes
 
         for component in path_components:
             if not isinstance(current_node, dict) or component not in current_node:
@@ -123,7 +120,7 @@ class CommonBaseModel(BaseModel):
         Returns:
             List[Dict[str, Any]]: A list of nodes (as dictionaries) that match the filter criteria.
         """
-        if self.adh_root is None:
+        if self._nodes is None:
             return []
 
         def match_node(node: Dict[str, Any], criteria: Dict[str, Any]) -> bool:
@@ -140,7 +137,7 @@ class CommonBaseModel(BaseModel):
                     search_recursive(value, criteria, next_path, results)
 
         results: List[Dict[str, Any]] = []
-        search_recursive(self.adh_root, filter_criteria, "", results)
+        search_recursive(self._nodes, filter_criteria, "", results)
         return results
 
     def update_node(self, path: str, data: Dict[str, Any]) -> None:
@@ -158,11 +155,11 @@ class CommonBaseModel(BaseModel):
         if not isinstance(data, dict):
             raise TypeError("The provided data must be a dictionary.")
 
-        if self.adh_root is None:
+        if self._nodes is None:
             raise NodeNotFoundError(f"The specified path doesn't exist in the ADH: {path}")
 
         path_components = path.split(".")
-        current_node: Any = self.adh_root
+        current_node: Any = self._nodes
 
         for component in path_components[:-1]:
             if not isinstance(current_node, dict) or component not in current_node:
@@ -205,11 +202,11 @@ class CommonBaseModel(BaseModel):
         Raises:
             NodeNotFoundError: If the specified path doesn't exist in the ADH.
         """
-        if self.adh_root is None:
+        if self._nodes is None:
             raise NodeNotFoundError(f"The specified path doesn't exist in the ADH: {path}")
 
         path_components = path.split(".")
-        current_node: Any = self.adh_root
+        current_node: Any = self._nodes
 
         for component in path_components[:-1]:
             if not isinstance(current_node, dict) or component not in current_node:
