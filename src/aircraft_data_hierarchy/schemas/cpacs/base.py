@@ -30,7 +30,7 @@ class CPACSBaseModel(BaseModel):
     """
     Lightweight Pydantic v2 base model for CPACS 3.5.1 Layer-1 source-schema types.
 
-    Intentionally avoids per-instance adh_root/aliases dicts to keep 10+ MB CPACS
+    Intentionally avoids per-instance node and alias dictionaries to keep 10+ MB CPACS
     documents fast and memory-efficient, while preserving full XML attribute/element
     round-trip metadata and optional SourceProvenance.
     """
